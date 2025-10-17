@@ -1,0 +1,122 @@
+@import url('reset.css');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap');
+
+
+.furniture__block {
+    background-image: url('../img/Rectangle_1.png');
+    background-repeat: no-repeat;
+    min-height: 612px;
+    padding-bottom: 170px;
+    padding-left: 1013px;
+    padding-top: 114px;
+}
+
+.title {
+    font-family: 'Lato', sans-serif;
+    color: #2F302C;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    padding-bottom: 20px;
+}
+
+.logo__banner {
+    color: #2F302C;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 96px;
+    font-weight: 800;
+    line-height: 100px;
+    margin-bottom: 16px;
+}
+
+.logo {
+    color: #2F302C;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100px;
+}
+
+.underline {
+    width: 308px;
+    height: 1px;
+    background: #2F302C;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    margin-bottom: 16px;
+}
+
+.description {
+    width: 374px;
+    font-family: "Lato", sans-serif;
+    color: #7E7F7C;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-top: 20px;
+    margin-bottom: 110px;
+}
+
+.pricing__card {
+    background: #fff;
+    width: 320px;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    margin: -170px 0 0 0;
+}
+
+.feature {
+  position: relative;          
+  padding-left: 36px;          
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  font-family: "Lato", sans-serif;
+  color: #2F302C;
+}
+
+.feature::before,
+.feature::after {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+
+.feature::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+}
+
+.feature::after {
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  text-align: center;
+  font-size: 14px;
+  color: #fff;
+  content: "";
+}
+
+
+.feature--available::before { 
+    background: #22c55e; 
+}
+.feature--available::after  { 
+    content: "✔"; 
+}
+
+.feature--unavailable { 
+    color: #999; 
+}
+.feature--unavailable::before { 
+    background: #cfcfcf; 
+}
+.feature--unavailable::after  { 
+    content: "✔"; 
+}
